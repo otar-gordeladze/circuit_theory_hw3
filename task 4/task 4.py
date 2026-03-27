@@ -14,21 +14,21 @@
 # r11 = 13
 # r12 = 19
 
-e1 = 36
-j2 = 5
+e1 = 20
+j2 = 4
 
-r1 = 5
-r2 = 3
-r3 = 15
-r4 = 3
-r5 = 18
-r6 = 3
-r7 = 16
-r8 = 17
-r9 = 10
-r10 = 13
-r11 = 8
-r12 = 15
+r1 = 1
+r2 = 4
+r3 = 6
+r4 = 20
+r5 = 17
+r6 = 16
+r7 = 18
+r8 = 16
+r9 = 17
+r10 = 7
+r11 = 15
+r12 = 14
 
 def parallel(a, b):
     return (a*b)/(a+b)
@@ -85,19 +85,10 @@ def main():
 
     I10, I11 = curdiv(I9, r10, r12 + r11)
     Ia = Uv / r7_
-    U_r2 = (I1 - j2) * r2
-    P_r2 = ((I1 - j2) ** 2) * r2
-    P_r1 = (I1 ** 2) * r1
-    P_src = U_r2 * j2 + P_r1 + P_r2 + e1 * I1
+    
     P_cons = (I1 ** 2) * r3_
     r_eq = r3_ + r1 + r2
-
-    print("Power cur: ", U_r2 * j2)
-    print("Power vol: ", e1 * I1)
-    print("P_r2 ", P_r2)
-    print("P_r1 ", P_r1)
-
-
+    P_src = (I1 ** 2) * r_eq
 
 
     print("Equivalent Resistance: ", r_eq)
