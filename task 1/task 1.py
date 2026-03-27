@@ -1,12 +1,12 @@
-uab = 63
+uab = 145
 
-r1 = 14
+r1 = 18
 r2 = 12
-r3 = 16
+r3 = 18
 r4 = 15
-r5 = 7
-r6 = 18
-r7 = 17
+r5 = 6
+r6 = 19
+r7 = 12
 
 
 
@@ -55,8 +55,8 @@ def main():
     I3 = u_diamond / (r357_)
     I4 = u_diamond / (r467_)
 
-    u_r6 = u_diamond - I3 * r3
-    u_r5 = u_diamond - I4 * r4
+    u_r5 = u_cb - I3 * r3
+    u_r6 = u_cb - I4 * r4
 
     I5 = u_r5 / r5
     I6 = u_r6 / r6
